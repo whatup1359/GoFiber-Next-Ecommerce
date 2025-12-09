@@ -11,3 +11,203 @@
 2025-12-09 10:25:50 GMT [33]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 FATAL:  the database system is starting up
 2025-12-09 10:25:51 GMT [40]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
 2025-12-09 10:25:51 GMT [40]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] FATAL:  the database system is starting up
+2025-12-09 10:25:52 GMT [30]: [2-1] user=,db=,app=,client= LOG:  database system was not properly shut down; automatic recovery in progress
+2025-12-09 10:25:52 GMT [30]: [3-1] user=,db=,app=,client= LOG:  redo starts at 0/19DE9B0
+2025-12-09 10:25:52 GMT [30]: [4-1] user=,db=,app=,client= LOG:  invalid record length at 0/19DEA98: expected at least 24, got 0
+2025-12-09 10:25:52 GMT [30]: [5-1] user=,db=,app=,client= LOG:  redo done at 0/19DEA60 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2025-12-09 10:25:52 GMT [28]: [1-1] user=,db=,app=,client= LOG:  checkpoint starting: end-of-recovery immediate wait
+2025-12-09 10:25:52 GMT [28]: [2-1] user=,db=,app=,client= LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.007 s, sync=0.004 s, total=0.027 s; sync files=2, longest=0.003 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/19DEA98, redo lsn=0/19DEA98
+2025-12-09 10:25:52 GMT [1]: [7-1] user=,db=,app=,client= LOG:  database system is ready to accept connections
+2025-12-09 10:25:53 GMT [44]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=39316
+2025-12-09 10:25:53 GMT [44]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:25:53 GMT [44]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:25:56 GMT [51]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:25:56 GMT [51]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:25:56 GMT [51]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.016 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:26:05 GMT [52]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=45418
+2025-12-09 10:26:05 GMT [52]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:26:05 GMT [52]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:26:05 GMT [53]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=45434
+2025-12-09 10:26:05 GMT [53]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:26:05 GMT [53]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:26:05 GMT [53]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.023 user=postgres database=ecommerce_prod host=172.20.0.3 port=45434
+2025-12-09 10:26:06 GMT [54]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=45444
+2025-12-09 10:26:06 GMT [55]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=45458
+2025-12-09 10:26:06 GMT [54]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:26:06 GMT [54]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:26:06 GMT [55]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:26:06 GMT [55]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:26:06 GMT [54]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.026 user=postgres database=ecommerce_prod host=172.20.0.3 port=45444
+2025-12-09 10:26:06 GMT [55]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.026 user=postgres database=ecommerce_prod host=172.20.0.3 port=45458
+2025-12-09 10:26:12 GMT [56]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=51408
+2025-12-09 10:26:12 GMT [57]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=51422
+2025-12-09 10:26:12 GMT [56]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:26:12 GMT [57]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:26:12 GMT [57]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:26:12 GMT [56]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:26:12 GMT [56]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.026 user=postgres database=ecommerce_prod host=172.20.0.3 port=51408
+2025-12-09 10:26:12 GMT [57]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.026 user=postgres database=ecommerce_prod host=172.20.0.3 port=51422
+2025-12-09 10:26:26 GMT [64]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:26:26 GMT [64]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:26:26 GMT [64]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.015 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:26:56 GMT [72]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:26:56 GMT [72]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:26:56 GMT [72]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.014 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:27:26 GMT [79]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:27:26 GMT [79]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:27:26 GMT [79]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.016 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:27:56 GMT [87]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:27:56 GMT [87]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:27:56 GMT [87]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.015 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:28:26 GMT [94]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:28:26 GMT [94]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:28:26 GMT [94]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.016 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:28:56 GMT [102]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:28:56 GMT [102]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:28:56 GMT [102]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.018 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:29:26 GMT [109]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:29:26 GMT [109]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:29:26 GMT [109]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.014 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:29:57 GMT [117]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:29:57 GMT [117]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:29:57 GMT [117]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.019 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:30:27 GMT [123]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:30:27 GMT [123]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:30:27 GMT [123]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.013 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:30:57 GMT [131]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:30:57 GMT [131]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:30:57 GMT [131]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.019 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:31:27 GMT [138]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:31:27 GMT [138]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:31:27 GMT [138]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.027 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:31:57 GMT [146]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:31:57 GMT [146]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:31:57 GMT [146]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.021 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:32:27 GMT [153]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:32:27 GMT [153]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:32:27 GMT [153]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.017 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:32:57 GMT [161]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:32:57 GMT [161]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:32:57 GMT [161]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.018 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:33:27 GMT [168]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:33:27 GMT [168]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:33:27 GMT [168]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.016 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:33:57 GMT [176]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:33:57 GMT [176]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:33:57 GMT [176]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.014 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:34:27 GMT [183]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:34:27 GMT [183]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:34:27 GMT [183]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.015 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:34:57 GMT [191]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:34:57 GMT [191]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:34:57 GMT [191]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.015 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:35:27 GMT [198]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:35:27 GMT [198]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:35:27 GMT [198]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.015 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:35:57 GMT [206]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:35:57 GMT [206]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:35:57 GMT [206]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.015 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:36:27 GMT [213]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:36:27 GMT [213]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:36:27 GMT [213]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.014 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:36:36 GMT [214]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.1 LOG:  connection received: host=172.20.0.1 port=36558
+2025-12-09 10:36:36 GMT [214]: [2-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.1 LOG:  invalid length of startup packet
+2025-12-09 10:36:36 GMT [215]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.1 LOG:  connection received: host=172.20.0.1 port=36568
+2025-12-09 10:36:37 GMT [215]: [2-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.1 LOG:  invalid length of startup packet
+2025-12-09 10:36:37 GMT [216]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.1 LOG:  connection received: host=172.20.0.1 port=36582
+2025-12-09 10:36:37 GMT [216]: [2-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.1 LOG:  invalid length of startup packet
+2025-12-09 10:36:37 GMT [217]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.1 LOG:  connection received: host=172.20.0.1 port=36590
+2025-12-09 10:36:37 GMT [217]: [2-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.1 LOG:  invalid length of startup packet
+2025-12-09 10:36:38 GMT [218]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=39688
+2025-12-09 10:36:38 GMT [218]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:36:38 GMT [218]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:36:38 GMT [218]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.025 user=postgres database=ecommerce_prod host=172.20.0.3 port=39688
+2025-12-09 10:36:41 GMT [219]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=37224
+2025-12-09 10:36:41 GMT [220]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=37238
+2025-12-09 10:36:41 GMT [220]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:36:41 GMT [220]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:36:41 GMT [219]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:36:41 GMT [219]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:36:41 GMT [219]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.032 user=postgres database=ecommerce_prod host=172.20.0.3 port=37224
+2025-12-09 10:36:41 GMT [220]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.032 user=postgres database=ecommerce_prod host=172.20.0.3 port=37238
+2025-12-09 10:36:43 GMT [221]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=37246
+2025-12-09 10:36:43 GMT [222]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=37244
+2025-12-09 10:36:43 GMT [221]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:36:43 GMT [221]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:36:43 GMT [222]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:36:43 GMT [222]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:36:43 GMT [221]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.031 user=postgres database=ecommerce_prod host=172.20.0.3 port=37246
+2025-12-09 10:36:43 GMT [222]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.031 user=postgres database=ecommerce_prod host=172.20.0.3 port=37244
+2025-12-09 10:36:44 GMT [223]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=37254
+2025-12-09 10:36:44 GMT [224]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=37268
+2025-12-09 10:36:44 GMT [224]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:36:44 GMT [224]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:36:44 GMT [223]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:36:44 GMT [223]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:36:44 GMT [224]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.033 user=postgres database=ecommerce_prod host=172.20.0.3 port=37268
+2025-12-09 10:36:44 GMT [223]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.033 user=postgres database=ecommerce_prod host=172.20.0.3 port=37254
+2025-12-09 10:36:57 GMT [232]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:36:57 GMT [232]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:36:57 GMT [232]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.017 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:37:27 GMT [239]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:37:27 GMT [239]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:37:27 GMT [239]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.016 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:37:57 GMT [247]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:37:57 GMT [247]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:37:57 GMT [247]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.016 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:38:14 GMT [248]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=48672
+2025-12-09 10:38:14 GMT [248]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:38:14 GMT [248]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:38:14 GMT [248]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.028 user=postgres database=ecommerce_prod host=172.20.0.3 port=48672
+2025-12-09 10:38:26 GMT [249]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=172.20.0.3 LOG:  connection received: host=172.20.0.3 port=55784
+2025-12-09 10:38:26 GMT [249]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authenticated: identity="postgres" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2025-12-09 10:38:26 GMT [249]: [3-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  connection authorized: user=postgres database=ecommerce_prod
+2025-12-09 10:38:26 GMT [249]: [4-1] user=postgres,db=ecommerce_prod,app=[unknown],client=172.20.0.3 LOG:  disconnection: session time: 0:00:00.023 user=postgres database=ecommerce_prod host=172.20.0.3 port=55784
+2025-12-09 10:38:27 GMT [256]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:38:27 GMT [256]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:38:28 GMT [256]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.017 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:38:58 GMT [264]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:38:58 GMT [264]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:38:58 GMT [264]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.014 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:39:28 GMT [271]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:39:28 GMT [271]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:39:28 GMT [271]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.019 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:39:58 GMT [279]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:39:58 GMT [279]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:39:58 GMT [279]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.013 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:40:28 GMT [286]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:40:28 GMT [286]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:40:28 GMT [286]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.016 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:40:58 GMT [294]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:40:58 GMT [294]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:40:58 GMT [294]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.017 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:41:28 GMT [301]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:41:28 GMT [301]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:41:28 GMT [301]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.014 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:41:58 GMT [309]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:41:58 GMT [309]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:41:58 GMT [309]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.022 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:42:28 GMT [316]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:42:28 GMT [316]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:42:28 GMT [316]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.012 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:42:58 GMT [324]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:42:58 GMT [324]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:42:58 GMT [324]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.017 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:43:28 GMT [331]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:43:28 GMT [331]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:43:28 GMT [331]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.016 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:43:58 GMT [339]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:43:58 GMT [339]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:43:58 GMT [339]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.014 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:44:28 GMT [346]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:44:28 GMT [346]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:44:28 GMT [346]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.015 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:44:58 GMT [354]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:44:58 GMT [354]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:44:58 GMT [354]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.015 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:45:28 GMT [361]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:45:28 GMT [361]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:45:28 GMT [361]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.017 user=postgres database=ecommerce_prod host=[local]
+2025-12-09 10:45:58 GMT [369]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-12-09 10:45:58 GMT [369]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-12-09 10:45:58 GMT [369]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.017 user=postgres database=ecommerce_prod host=[local]
